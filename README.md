@@ -4,7 +4,7 @@
 
    
 
-  <p><a href="#paper-and-code"><img src="https://img.shields.io/badge/arXiv-coming%20soon-B31B1B?logo=arxiv&amp;logoColor=white" alt="arXiv: coming soon" /></a> <a href="#paper-and-code"><img src="https://img.shields.io/badge/code-under%20review-555555" alt="Code: under review" /></a></p>
+  <p><a href="https://arxiv.org/abs/2612.26329"><img src="https://img.shields.io/badge/arXiv-2612.26329-B31B1B?logo=arxiv&amp;logoColor=white" alt="arXiv: 2612.26329" /></a> <a href="#paper-and-code"><img src="https://img.shields.io/badge/code-under%20review-555555" alt="Code: under review" /></a></p>
 </div>
 
 ## What is STIR?
@@ -30,7 +30,7 @@ In the learning curves, gray is GRPO, blue is STIRₛ, and green is STIR. These 
 
 ## Paper and code
 
-- **Paper (arXiv):** coming soon. The link will be added here when available.
+- **Paper:** [STIR on arXiv (2612.26329)](https://arxiv.org/abs/2612.26329).
 - **Code:** the code repository is currently under review. We will add its link after approval and release.
 
-This repository is a project preview containing the logo and selected result figures. The paper and implementation are not hosted here.
+This repository is a project preview containing the logo and selected result figures. The full paper is available on arXiv; the implementation is not hosted here.
