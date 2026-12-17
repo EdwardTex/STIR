@@ -1,7 +1,7 @@
 <div align="center">
-  <h1><img src="assets/stir-logo.jpg" alt="STIR logo" width="250" align="absmiddle" /> STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning</h1>
+  <h1><img src="assets/stir-logo.jpg" alt="STIR logo" width="250" align="absmiddle" /> STIR: State-Guided Trajectory Intervention and Repair</h1>
 
-  
+   for Agentic Reinforcement Learning
 
   <p><a href="#paper-and-code"><img src="https://img.shields.io/badge/arXiv-coming%20soon-B31B1B?logo=arxiv&amp;logoColor=white" alt="arXiv: coming soon" /></a> <a href="#paper-and-code"><img src="https://img.shields.io/badge/code-under%20review-555555" alt="Code: under review" /></a></p>
 </div>
