@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><img src="assets/stir-logo.jpg" alt="STIR logo" width="170" align="absmiddle" /> STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning</h1>
+  <h1><img src="assets/stir-logo.jpg" alt="STIR logo" width="250" align="absmiddle" /> STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning</h1>
 
   
 
