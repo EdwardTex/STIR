@@ -1,11 +1,9 @@
 <div align="center">
-  <img src="assets/stir-logo.jpg" alt="STIR logo" width="220" />
+  <h1><img src="assets/stir-logo.jpg" alt="STIR logo" width="72" align="absmiddle" /> STIR</h1>
 
-  # STIR
+  <strong>State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning</strong>
 
-  **State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning**
-
-  [arXiv: coming soon](#paper-and-code) · [Code: under review](#paper-and-code)
+  <p><a href="#paper-and-code"><img src="https://img.shields.io/badge/arXiv-coming%20soon-B31B1B?logo=arxiv&amp;logoColor=white" alt="arXiv: coming soon" /></a> <a href="#paper-and-code"><img src="https://img.shields.io/badge/code-under%20review-555555" alt="Code: under review" /></a></p>
 </div>
 
 ## What is STIR?
@@ -16,13 +14,16 @@ Training coding agents with group relative policy optimization can waste expensi
 
 With a Qwen3-14B base model, STIR achieves **20.4%** success on all 500 SWE-bench Verified tasks, compared with **17.0%** for GRPO and **9.8%** for the base model. STIRₛ reaches **19.4%**.
 
-![SWE-bench Verified success rates for the base model, GRPO, STIR-s, STIR, and reference models](assets/swe-bench-verified.png)
+<p align="center"><img src="assets/swe-bench-verified.svg" alt="SWE-bench Verified success rates for the base model, GRPO, STIR-s, STIR, and reference models" width="520" /></p>
 
 On the local 640-task validation set, the final checkpoints reach **23.13%** for STIR, **21.56%** for STIRₛ, and **18.75%** for GRPO. STIR reaches GRPO's observed validation peak of 19.84% in **76.18** recorded training hours, versus **92.31** hours for GRPO (17.5% less time to that target). Repair adds work per update; this comparison is time to the observed target score.
 
-| Validation by training update | Best observed validation by recorded training time |
-| :---: | :---: |
-| ![Local validation success versus training update](assets/local-validation-by-update.png) | ![Best observed local validation success versus recorded training time](assets/local-validation-by-time.png) |
+<p align="center">
+  <img src="assets/local-validation-by-update.svg" alt="Local validation success versus training update" width="290" />
+  <img src="assets/local-validation-by-time.svg" alt="Best observed local validation success versus recorded training time" width="345" />
+</p>
+
+<p align="center"><sub>Local validation by training update (left) and best observed validation by recorded training time (right).</sub></p>
 
 In the learning curves, gray is GRPO, blue is STIRₛ, and green is STIR. These plots and figures come from the study's main results.
 
